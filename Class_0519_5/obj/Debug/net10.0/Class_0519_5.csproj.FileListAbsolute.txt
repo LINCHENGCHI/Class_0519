@@ -1,0 +1,14 @@
+C:\Users\Administrator\Desktop\Class_0519_5\bin\Debug\net10.0\Class_0519_5.exe
+C:\Users\Administrator\Desktop\Class_0519_5\bin\Debug\net10.0\Class_0519_5.deps.json
+C:\Users\Administrator\Desktop\Class_0519_5\bin\Debug\net10.0\Class_0519_5.runtimeconfig.json
+C:\Users\Administrator\Desktop\Class_0519_5\bin\Debug\net10.0\Class_0519_5.dll
+C:\Users\Administrator\Desktop\Class_0519_5\bin\Debug\net10.0\Class_0519_5.pdb
+C:\Users\Administrator\Desktop\Class_0519_5\obj\Debug\net10.0\Class_0519_5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\Class_0519_5\obj\Debug\net10.0\Class_0519_5.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\Class_0519_5\obj\Debug\net10.0\Class_0519_5.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\Class_0519_5\obj\Debug\net10.0\Class_0519_5.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\Class_0519_5\obj\Debug\net10.0\Class_0519_5.dll
+C:\Users\Administrator\Desktop\Class_0519_5\obj\Debug\net10.0\refint\Class_0519_5.dll
+C:\Users\Administrator\Desktop\Class_0519_5\obj\Debug\net10.0\Class_0519_5.pdb
+C:\Users\Administrator\Desktop\Class_0519_5\obj\Debug\net10.0\Class_0519_5.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\Class_0519_5\obj\Debug\net10.0\ref\Class_0519_5.dll
